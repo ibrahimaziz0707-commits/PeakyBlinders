@@ -1,0 +1,96 @@
+*{box-sizing:border-box}
+.search-page{width:100%;max-width:1240px;margin:0 auto;padding:104px 20px 65px;min-height:calc(100vh - 84px)}
+.search-page h1{font-family:monospace;font-size:32px;margin:0 0 42px;color:#111}
+.search-form{width:100%;position:relative;margin-bottom:30px}
+.search-form>label{position:absolute;top:-9px;left:12px;background:#fff;padding:0 6px;color:#777;font:13px monospace;z-index:1}
+.search-input-wrap{height:56px;border:1px solid #ddd;display:flex;align-items:center;padding:0 14px;gap:12px}
+.search-input-wrap i{font-size:18px;color:#888}
+.search-input-wrap input{flex:1;min-width:0;height:100%;border:0;outline:0;font:16px monospace;color:#111}
+.search-input-wrap button{height:40px;padding:0 20px;background:#26394b;color:#fff;border:0;font:700 14px monospace;cursor:pointer}
+.search-count{font:14px monospace;color:#68717c;margin:18px 0}
+.search-results{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px 22px}
+.search-card{position:relative;min-width:0}
+.search-card-link{display:block;color:#111;text-decoration:none}
+.search-card-image-wrap{width:100%;aspect-ratio:3/4;background:#f7f7f7;overflow:hidden}
+.search-card-image{width:100%;height:100%;object-fit:contain;display:block;transition:transform .25s ease}
+.search-card:hover .search-card-image{transform:scale(1.035)}
+.search-card h3{font:700 16px/1.5 monospace;margin:11px 0 5px}
+.search-card p{font:15px monospace;color:#34404a}
+.search-fav{position:absolute;right:12px;top:12px;width:40px;height:40px;border:1px solid #e5e5e5;border-radius:50%;background:#fff;z-index:2;font-size:21px;cursor:pointer}
+.search-fav.active{color:#d12c45}
+.search-empty{font:15px monospace;color:#777;padding:20px 0 50px}
+@media(max-width:900px){.search-results{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:600px){.search-page{padding:100px 14px 45px}.search-results{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 12px}.search-page h1{font-size:27px}.search-card h3{font-size:14px}}
+@media (max-width: 1200px) {
+    .search-page { width: 100%; padding: 25px 12px; }
+    .search-page h1 { font-size: 23px; }
+    .search-form { width: 100%; }
+    .search-input-wrap { width: 100%; }
+    .search-input-wrap input { min-width: 0; width: 100%; font-size: 14px; }
+    .search-results { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 10px; }
+    .search-card h3 { font-size: 13px; }
+    .search-card p { font-size: 12px; }
+    .search-fav { width: 34px; height: 34px; }
+    .footer-container { width: 90%; min-height: 0; padding: 35px 0; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 25px 14px; }
+    .footer-column h3 { font-size: 15px; margin-bottom: 14px; }
+    .footer-column ul li a, .confidence .main-text { font-size: 13px; }
+    .confidence .captcha-text { font-size: 11px; }
+    .payment-methods, .currency-list { flex-wrap: wrap; gap: 10px; }
+    .footer-bottom { height: auto; padding: 12px; flex-wrap: wrap; gap: 12px 18px; }
+    .footer-bottom a { font-size: 12px; }
+}
+@media (max-width: 1000px) {
+    .search-page { width: 100%; padding: 25px 12px; }
+    .search-page h1 { font-size: 23px; }
+    .search-form { width: 100%; }
+    .search-input-wrap { width: 100%; }
+    .search-input-wrap input { min-width: 0; width: 100%; font-size: 14px; }
+    .search-results { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 10px; }
+    .search-card h3 { font-size: 13px; }
+    .search-card p { font-size: 12px; }
+    .search-fav { width: 34px; height: 34px; }
+    .footer-container { width: 90%; min-height: 0; padding: 35px 0; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 25px 14px; }
+    .footer-column h3 { font-size: 15px; margin-bottom: 14px; }
+    .footer-column ul li a, .confidence .main-text { font-size: 13px; }
+    .confidence .captcha-text { font-size: 11px; }
+    .payment-methods, .currency-list { flex-wrap: wrap; gap: 10px; }
+    .footer-bottom { height: auto; padding: 12px; flex-wrap: wrap; gap: 12px 18px; }
+    .footer-bottom a { font-size: 12px; }
+}
+@media (max-width: 750px) {
+    .search-page { width: 100%; padding: 25px 12px; }
+    .search-page h1 { font-size: 23px; }
+    .search-form { width: 100%; }
+    .search-input-wrap { width: 100%; }
+    .search-input-wrap input { min-width: 0; width: 100%; font-size: 14px; }
+    .search-results { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 10px; }
+    .search-card h3 { font-size: 13px; }
+    .search-card p { font-size: 12px; }
+    .search-fav { width: 34px; height: 34px; }
+    .footer-container { width: 90%; min-height: 0; padding: 35px 0; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 25px 14px; }
+    .footer-column h3 { font-size: 15px; margin-bottom: 14px; }
+    .footer-column ul li a, .confidence .main-text { font-size: 13px; }
+    .confidence .captcha-text { font-size: 11px; }
+    .payment-methods, .currency-list { flex-wrap: wrap; gap: 10px; }
+    .footer-bottom { height: auto; padding: 12px; flex-wrap: wrap; gap: 12px 18px; }
+    .footer-bottom a { font-size: 12px; }
+}
+/* Responsive layout: screens up to 500px */
+@media (max-width: 500px) {
+    .search-page { width: 100%; padding: 25px 12px; }
+    .search-page h1 { font-size: 23px; }
+    .search-form { width: 100%; }
+    .search-input-wrap { width: 100%; }
+    .search-input-wrap input { min-width: 0; width: 100%; font-size: 14px; }
+    .search-results { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 10px; }
+    .search-card h3 { font-size: 13px; }
+    .search-card p { font-size: 12px; }
+    .search-fav { width: 34px; height: 34px; }
+    .footer-container { width: 90%; min-height: 0; padding: 35px 0; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 25px 14px; }
+    .footer-column h3 { font-size: 15px; margin-bottom: 14px; }
+    .footer-column ul li a, .confidence .main-text { font-size: 13px; }
+    .confidence .captcha-text { font-size: 11px; }
+    .payment-methods, .currency-list { flex-wrap: wrap; gap: 10px; }
+    .footer-bottom { height: auto; padding: 12px; flex-wrap: wrap; gap: 12px 18px; }
+    .footer-bottom a { font-size: 12px; }
+}

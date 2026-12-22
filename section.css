@@ -1,0 +1,438 @@
+*{
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+.header {
+    width: 100%;
+    height: 84px;
+    border-bottom: 1px solid #333;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0px 150px;
+    position: fixed;
+    z-index: 9999;
+}
+.logo {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+}
+.logo img {
+    width: 220px;
+    height: auto;
+    display: block;
+}
+.navbar {
+    display: flex;
+    align-items: center;
+    margin-left: 45px;
+    white-space: nowrap;
+    gap: 20px;
+    font-weight: 300;
+}
+.navbar a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+.navbar a:hover {
+    color: #aaa;
+}
+.ikonlar {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    margin-left: 40px;
+}
+.ikonlar a {
+    color: white;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+}
+.ikonlar a i{
+    font-size: 24px;
+}
+.ikonlar a:hover{
+ color: gray;
+ transition: 0.3s;
+}
+.footer {
+    width: 100%;
+    background-color: #000;
+    color: #fff;
+}
+.footer-container {
+    width: 80%;
+    margin: 0 auto;
+    min-height: 575px;
+    padding-top: 45px;
+    padding-bottom: 80px;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr 2fr 1.3fr;
+    column-gap: 40px;
+}
+.footer-column h3 {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 29px;
+}
+
+.footer-column ul li {
+    margin-bottom: 17px;
+}
+
+.footer-column ul li a {
+    color: #fff;
+    font-size: 20px;
+    font-weight: bold;
+    line-height: 1.35;
+}
+.footer-column ul li a:hover,
+.footer-bottom a:hover {
+    opacity: 0.6;
+}
+.confidence .main-text {
+    font-size: 20px;
+    font-weight: bold;
+    line-height: 1.55;
+    margin-bottom: 27px;
+}
+
+.confidence .captcha-text {
+    font-size: 16px;
+    font-weight: bold;
+    line-height: 2;
+    margin-bottom: 25px;
+}
+.payment-methods {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.payment-methods img {
+    width: 48px;
+    height: 38px;
+    object-fit: contain;
+    border-radius: 4px;
+}
+.currency-list {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.currency-list span {
+    font-family: Arial, sans-serif;
+    font-size: 32px;
+    font-weight: 300;
+    cursor: pointer;
+    position: relative;
+}
+
+.currency-list .active::after {
+    position: absolute;
+    width: 100%;
+    height: 2px;
+    background-color: #fff;
+    left: 0;
+    bottom: -10px;
+}
+.footer-bottom {
+    width: 100%;
+    height: 67px;
+    background-color: #454646;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 43px;
+}
+.footer-bottom a {
+    color: #fff;
+    font-size: 17px;
+    font-weight: bold;
+}
+/*main ucun*/
+.sehife {
+    width: 100%;
+    max-width: 1385px;
+    margin: 0 auto;
+    padding: 22px 0;
+    border-top: 84px solid white;
+}
+.naviqasiya {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 24px;
+    font-size: 16px;
+    font-weight: bold;
+}
+.naviqasiya a {
+    text-decoration: none;
+    color: #172338;
+}
+.naviqasiya span {
+    color: #84909e;
+}
+.banner {
+    width: 100%;
+    height: 375px;
+    border-radius: 7px;
+    background:
+        linear-gradient(to right, rgba(0,0,0,.48), rgba(0,0,0,.12)),
+        url("https://images.podos.io/yfshc449hnf6spkugkqyd5eocafdrjyxocrtd6exho0v3qho.jpeg.webp?w=1110&h=301&fy=0.21392698014105&v=2") center / cover no-repeat;
+    display: flex;
+    align-items: center;
+    padding: 55px;
+    overflow: hidden;
+}
+.banner-metni {
+    width: 100%;
+    color: white;
+}
+.banner-metni h1 {
+    font-size: 42px;
+    margin-bottom: 12px;
+}
+
+.banner-metni p {
+    font-size: 21px;
+    line-height: 1.65;
+    font-weight: bold;
+    max-width: 1220px;
+}
+.aciqlama {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin: 12px 5px 30px;
+    overflow: hidden;
+}
+.aciqlama p {
+    font-size: 16px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.filtrler {
+    display: grid;
+    grid-template-columns: 165px repeat(4, 1fr);
+    gap: 20px;
+    align-items: center;
+}
+
+.filtr-basliq {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.filtr-basliq h2 {
+    font-size: 23px;
+}
+
+.filtr-icon {
+    font-size: 30px;
+}
+
+.filtr {
+    position: relative;
+    height: 62px;
+}
+
+.filtr label {
+    position: absolute;
+    top: -10px;
+    left: 12px;
+    background: white;
+    padding: 0 5px;
+    color: #7b8290;
+    font-size: 14px;
+}
+
+.filtr select {
+    width: 100%;
+    height: 62px;
+    padding: 0 16px;
+    border: 1px solid #ddd;
+    background: white;
+    color: #727b8a;
+    font-family: Georgia, serif;
+    font-size: 18px;
+    cursor: pointer;
+    outline: none;
+}
+
+@media (max-width: 1100px) {
+    .sehife {
+        padding: 20px;
+    }
+
+    .filtrler {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .filtr-basliq {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (max-width: 600px) {
+    .sehife {
+        padding: 15px;
+    }
+
+    .banner {
+        height: 300px;
+        padding: 25px;
+    }
+
+    .banner-metni h1 {
+        font-size: 27px;
+    }
+
+    .banner-metni p {
+        font-size: 15px;
+    }
+
+    .filtrler {
+        grid-template-columns: 1fr;
+    }
+
+    .filtr-basliq {
+        grid-column: auto;
+    }
+}
+
+.catalog-section{width:100%;margin:42px 0 70px}
+.catalog-heading{display:flex;align-items:center;justify-content:space-between;margin-bottom:22px}
+.catalog-heading h2{font-size:28px;font-weight:700}
+.catalog-heading p{font-size:14px;color:#727b8a}
+.catalog-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:34px 22px}
+.catalog-card{min-width:0;position:relative;color:#111}
+.catalog-card-link{display:block;color:inherit;text-decoration:none}
+.catalog-card-image-wrap{position:relative;width:100%;aspect-ratio:3/4;background:#f7f7f7;overflow:hidden}
+.catalog-card-image{width:100%;height:100%;object-fit:contain;display:block;transition:transform .25s ease}
+.catalog-card:hover .catalog-card-image{transform:scale(1.035)}
+.catalog-card-name{font-size:16px;line-height:1.5;font-weight:700;margin:12px 0 5px}
+.catalog-card-price{font-size:15px;color:#34404a}
+.catalog-fav{position:absolute;top:12px;right:12px;width:42px;height:42px;border:1px solid #e5e5e5;border-radius:50%;background:#fff;cursor:pointer;font-size:21px;z-index:2}
+.catalog-fav.active{color:#d12c45}
+.no-products{text-align:center;padding:55px 10px;font-size:18px}
+@media(max-width:900px){.catalog-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:600px){.catalog-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 12px}.catalog-heading h2{font-size:22px}.catalog-card-name{font-size:14px}}
+
+/* Responsive layout: screens up to 500px */
+@media (max-width: 500px) {
+    .sehife { padding: 15px 12px; }
+    .naviqasiya { flex-wrap: wrap; gap: 7px; font-size: 11px; margin-bottom: 15px; }
+    .banner { height: 260px; padding: 18px; }
+    .banner-metni h1 { font-size: 25px; }
+    .banner-metni p { font-size: 13px; line-height: 1.5; }
+    .aciqlama { margin: 12px 0 22px; }
+    .aciqlama p { font-size: 12px; white-space: normal; }
+    .filtrler { grid-template-columns: 1fr; gap: 15px; }
+    .filtr-basliq { grid-column: auto; }
+    .filtr select { height: 50px; font-size: 15px; }
+    .catalog-section { margin: 25px 0 40px; }
+    .catalog-heading h2 { font-size: 21px; }
+    .catalog-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 10px; }
+    .catalog-card-name { font-size: 13px; }
+    .catalog-card-price { font-size: 13px; }
+    .catalog-fav { width: 34px; height: 34px; top: 7px; right: 7px; }
+    .esas-bolme { width: 100%; max-width: none; padding: 0 10px; margin: 25px auto; gap: 14px; }
+    .mehsul-sirasi { width: 100%; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 9px; }
+    .mehsul-karti { min-width: 0; }
+    .mehsul-sekli { width: 100%; height: auto; }
+    .mehsul-adi { font-size: 12px; line-height: 1.4; }
+    .footer-container { width: 90%; min-height: 0; padding: 35px 0; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 16px; }
+    .footer-column h3 { font-size: 15px; margin-bottom: 14px; }
+    .footer-column ul li { margin-bottom: 10px; }
+    .footer-column ul li a, .confidence .main-text { font-size: 13px; }
+    .confidence .captcha-text { font-size: 11px; }
+    .payment-methods { flex-wrap: wrap; gap: 10px; }
+    .payment-methods img { width: 38px; height: 30px; }
+    .currency-list { flex-wrap: wrap; gap: 12px; }
+    .currency-list span { font-size: 23px; }
+    .footer-bottom { height: auto; min-height: 55px; padding: 12px; flex-wrap: wrap; gap: 12px 20px; }
+    .footer-bottom a { font-size: 12px; }
+}
+
+@media (max-width: 1000px) {
+    .sehife { padding: 15px 12px; }
+    .naviqasiya { flex-wrap: wrap; gap: 7px; font-size: 11px; margin-bottom: 15px; }
+    .banner { height: 260px; padding: 18px; }
+    .banner-metni h1 { font-size: 25px; }
+    .banner-metni p { font-size: 13px; line-height: 1.5; }
+    .aciqlama { margin: 12px 0 22px; }
+    .aciqlama p { font-size: 12px; white-space: normal; }
+    .filtrler { grid-template-columns: 1fr; gap: 15px; }
+    .filtr-basliq { grid-column: auto; }
+    .filtr select { height: 50px; font-size: 15px; }
+    .catalog-section { margin: 25px 0 40px; }
+    .catalog-heading h2 { font-size: 21px; }
+    .catalog-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 10px; }
+    .catalog-card-name { font-size: 13px; }
+    .catalog-card-price { font-size: 13px; }
+    .catalog-fav { width: 34px; height: 34px; top: 7px; right: 7px; }
+    .esas-bolme { width: 100%; max-width: none; padding: 0 10px; margin: 25px auto; gap: 14px; }
+    .mehsul-sirasi { width: 100%; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 9px; }
+    .mehsul-karti { min-width: 0; }
+    .mehsul-sekli { width: 100%; height: auto; }
+    .mehsul-adi { font-size: 12px; line-height: 1.4; }
+    .footer-container { width: 90%; min-height: 0; padding: 35px 0; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 16px; }
+    .footer-column h3 { font-size: 15px; margin-bottom: 14px; }
+    .footer-column ul li { margin-bottom: 10px; }
+    .footer-column ul li a, .confidence .main-text { font-size: 13px; }
+    .confidence .captcha-text { font-size: 11px; }
+    .payment-methods { flex-wrap: wrap; gap: 10px; }
+    .payment-methods img { width: 38px; height: 30px; }
+    .currency-list { flex-wrap: wrap; gap: 12px; }
+    .currency-list span { font-size: 23px; }
+    .footer-bottom { height: auto; min-height: 55px; padding: 12px; flex-wrap: wrap; gap: 12px 20px; }
+    .footer-bottom a { font-size: 12px; }
+}
+@media (max-width: 750px) {
+    .sehife { padding: 15px 12px; }
+    .naviqasiya { flex-wrap: wrap; gap: 7px; font-size: 11px; margin-bottom: 15px; }
+    .banner { height: 260px; padding: 18px; }
+    .banner-metni h1 { font-size: 25px; }
+    .banner-metni p { font-size: 13px; line-height: 1.5; }
+    .aciqlama { margin: 12px 0 22px; }
+    .aciqlama p { font-size: 12px; white-space: normal; }
+    .filtrler { grid-template-columns: 1fr; gap: 15px; }
+    .filtr-basliq { grid-column: auto; }
+    .filtr select { height: 50px; font-size: 15px; }
+    .catalog-section { margin: 25px 0 40px; }
+    .catalog-heading h2 { font-size: 21px; }
+    .catalog-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 10px; }
+    .catalog-card-name { font-size: 13px; }
+    .catalog-card-price { font-size: 13px; }
+    .catalog-fav { width: 34px; height: 34px; top: 7px; right: 7px; }
+    .esas-bolme { width: 100%; max-width: none; padding: 0 10px; margin: 25px auto; gap: 14px; }
+    .mehsul-sirasi { width: 100%; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 9px; }
+    .mehsul-karti { min-width: 0; }
+    .mehsul-sekli { width: 100%; height: auto; }
+    .mehsul-adi { font-size: 12px; line-height: 1.4; }
+    .footer-container { width: 90%; min-height: 0; padding: 35px 0; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 16px; }
+    .footer-column h3 { font-size: 15px; margin-bottom: 14px; }
+    .footer-column ul li { margin-bottom: 10px; }
+    .footer-column ul li a, .confidence .main-text { font-size: 13px; }
+    .confidence .captcha-text { font-size: 11px; }
+    .payment-methods { flex-wrap: wrap; gap: 10px; }
+    .payment-methods img { width: 38px; height: 30px; }
+    .currency-list { flex-wrap: wrap; gap: 12px; }
+    .currency-list span { font-size: 23px; }
+    .footer-bottom { height: auto; min-height: 55px; padding: 12px; flex-wrap: wrap; gap: 12px 20px; }
+    .footer-bottom a { font-size: 12px; }
+}

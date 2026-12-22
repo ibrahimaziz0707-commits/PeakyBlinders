@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="section.css">
+
+    <style>
+        .esas-bolme {
+            width: 100%;
+            max-width: 1385px;
+            margin: 35px auto 70px;
+            padding: 0 12px;
+            display: flex;
+            flex-direction: column;
+            gap: 32px;
+        }
+        .mehsul-sirasi {
+            width: 100%;
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 28px 22px;
+        }
+
+        .mehsul-karti {
+            min-width: 0;
+            overflow: hidden;
+        }
+
+        .mehsul-karti a {
+            display: block;
+            height: 100%;
+            color: #111;
+            text-decoration: none;
+        }
+
+        .mehsul-sekli {
+            display: block;
+            width: 100%;
+            height: 285px;
+            object-fit: contain;
+            background: #f7f7f7;
+            transition: transform .25s ease;
+        }
+
+        .mehsul-karti a:hover .mehsul-sekli {
+            transform: scale(1.025);
+        }
+
+        .mehsul-adi {
+            margin: 12px 0 5px;
+            color: #111;
+            font-family: monospace;
+            font-size: 16px;
+            font-weight: 700;
+            line-height: 1.45;
+            overflow-wrap: anywhere;
+        }
+
+        @media (max-width: 700px) {
+            .mehsul-sirasi {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 22px 14px;
+            }
+
+            .mehsul-sekli {
+                height: 230px;
+            }
+
+            .mehsul-adi {
+                font-size: 14px;
+            }
+        }
+
+        @media (max-width: 380px) {
+            .mehsul-sirasi {
+                grid-template-columns: 1fr;
+            }
+
+            .mehsul-sekli {
+                height: 260px;
+            }
+        }
+    </style>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+<body>
+<header class="header">
+    <a class="logo" href="index.htm" aria-label="Peaky Blinders home">
+        <img src="https://images.podos.io/5nzdqpkdb0lzmh5sh6q9rmrey7l5vynhg8w8vowasnkf0czh.png.webp?h=250&fit=contain&v=2" alt="Peaky Blinders">
+    </a>
+    <nav class="navbar">
+        <a href="section.htm">MEN</a>
+        <a href="section.htm">WOMEN</a>
+        <a href="section.htm">T-SHIRTS</a>
+        <a href="section.htm">SWEATSHIRTS & HOODIES</a>
+        <a href="section.htm">OVERSIZED</a>
+        <a href="section.htm">ACCESSORIES</a>
+        <a href="section.htm">GIFT GUIDE</a>
+    </nav>
+    <div class="ikonlar">
+        <a href="favorit.htm" class="sevimliler" aria-label="Favorites"><i class="fa-regular fa-heart"></i></a>
+        <a href="search.htm" class="sevimliler" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></a>
+        <a href="bag.htm" class="sevimliler" aria-label="Bag"><i class="fa-solid fa-bag-shopping"></i><span class="header-count" id="bagCount">0</span></a>
+    </div>
+
+</header>
+<main>
+    
+<div class="sehife">
+    <div class="naviqasiya">
+        <a href="#">Peaky Blinders | Official Merchandise</a>
+        <span>›</span>
+        <span>Peaky Blinders Mens Clothing</span>
+    </div>
+    <section class="banner">
+        <div class="banner-metni">
+            <h1>Peaky Blinders Mens Clothing</h1>
+            <p>
+                Step into the world of the Shelbys with peaky blinders mens clothing.
+                From vintage style mens clothing to 1920s style mens tops,
+                capture the grit and heritage of Small Heath in every thread.
+            </p>
+        </div>
+    </section>
+    <div class="aciqlama">
+        <p>
+            Embrace the unmistakable Shelby swagger with our exclusive range
+            of peaky blinders mens clothing. Built for those who value heritage...
+        </p>
+        <span>▼</span>
+    </div>
+    <section class="filtrler">
+        <div class="filtr-basliq">
+            <span class="filtr-icon">☷</span>
+            <h2>Filters</h2>
+        </div>
+        <div class="filtr">
+            <label for="nov">Types</label>
+            <select id="nov">
+                <option value="">All types</option>
+            </select>
+        </div>
+        <div class="filtr">
+            <label for="olcu">Sizes</label>
+            <select id="olcu">
+                <option value="">All sizes</option>
+            </select>
+        </div>
+        <div class="filtr">
+            <label for="reng">Colours</label>
+            <select id="reng">
+                <option value="">All colours</option>
+            </select>
+        </div>
+        <div class="filtr">
+            <label for="sirala">Sort By</label>
+            <select id="sirala">
+                <option value="recommended">Recommended</option>
+                <option value="price-low">Price: low to high</option>
+                <option value="price-high">Price: high to low</option>
+                <option value="name">Name: A to Z</option>
+            </select>
+        </div>
+    </section>
+</div>
+
+<section class="esas-bolme">
+    <div class="mehsul-sirasi">
+      <div class="mehsul-karti">
+        <a href="ekran.htm?id=garrison-peaky-blinders-t-shirt">
+          <img src="https://images.podos.io/e89b2930770cbf780e35580db33d8a14e333d98e5532e72d.png.jpg?w=640&amp;h=auto" alt="The Garrison (Dark) T-Shirt" class="mehsul-sekli" />
+          <p class="mehsul-adi">The Garrison (Dark) T-Shirt</p>
+        </a>
+      </div>
+
+      <div class="mehsul-karti">
+        <a href="ekran.htm?id=peaky-blinders-garrison-jumper">
+          <img src="https://images.podos.io/f51293ef8c0c4a68de2943ed649ab55bd00cf7977e21f577.png.jpg?w=640&amp;h=auto" alt="The Garrison (Dark) Sweatshirt" class="mehsul-sekli" />
+          <p class="mehsul-adi">The Garrison (Dark) Sweatshirt</p>
+        </a>
+      </div>
+
+      <div class="mehsul-karti">
+        <a href="ekran.htm?id=the-garrison-peaky-blinders-hoodie">
+          <img src="https://images.podos.io/4f5dbeb4314234815b0a47cd9a9de8f2c7e48e21eef45bb8.png.jpg?w=640&amp;h=auto" alt="The Garrison (Dark) Hoodie" class="mehsul-sekli" />
+          <p class="mehsul-adi">The Garrison (Dark) Hoodie</p>
+        </a>
+      </div>
+
+      <div class="mehsul-karti">
+        <a href="ekran.htm?id=shelby-company-peaky-blinders-t-shirt">
+          <img src="https://images.podos.io/58fdb6bbeabbb504d0a942c67a6206483d58f0dae7b83b49.png.jpg?w=640&amp;h=auto" alt="The Shelby Company T-Shirt" class="mehsul-sekli" />
+          <p class="mehsul-adi">The Shelby Company T-Shirt</p>
+        </a>
+      </div>
+    </div>
+    <div class="mehsul-sirasi">
+      <div class="mehsul-karti">
+        <a href="ekran.htm?id=peaky-blinders-shelby-company-jumper">
+          <img src="https://images.podos.io/777c4b7e4cccc6eaea31fc8edb6fa8a564361665d096ebd3.png.jpg?w=640&amp;h=auto" alt="The Shelby Company Sweatshirt" class="mehsul-sekli" />
+          <p class="mehsul-adi">The Shelby Company Sweatshirt</p>
+        </a>
+      </div>
+
+      <div class="mehsul-karti">
+        <a href="ekran.htm?id=peaky-blinders-horseshoe-t-shirt">
+          <img src="https://images.podos.io/ce53e45444c404b48c27a9b30a58afa100cc4144190cbf6b.png.jpg?w=640&amp;h=auto" alt="By Order of the Peaky Blinders T-Shirt" class="mehsul-sekli" />
+          <p class="mehsul-adi">By Order of the Peaky Blinders T-Shirt</p>
+        </a>
+      </div>
+
+      <div class="mehsul-karti">
+        <a href="ekran.htm?id=by-order-of-the-peaky-blinders-hoodie">
+          <img src="https://images.podos.io/efc064146d951219dbc9e3b220fd10600b26caffac37d18a.png.jpg?w=640&amp;h=auto" alt="By Order of the Peaky Blinders Hoodie" class="mehsul-sekli" />
+          <p class="mehsul-adi">By Order of the Peaky Blinders Hoodie</p>
+        </a>
+      </div>
+
+      <div class="mehsul-karti">
+        <a href="ekran.htm?id=peaky-blinders-boxing-t-shirt">
+          <img src="https://images.podos.io/3faa530edecdcb14e9a8533a31315dd887a104fd71b221c7.png.jpg?w=640&amp;h=auto" alt="Peaky Blinders Boxing Club T-Shirt" class="mehsul-sekli" />
+          <p class="mehsul-adi">Peaky Blinders Boxing Club T-Shirt</p>
+        </a>
+      </div>
+    </div>
+    <div class="mehsul-sirasi">
+      <div class="mehsul-karti">
+        <a href="ekran.htm?id=peaky-blinders-boxing-hoodie">
+          <img src="https://images.podos.io/ee30ca3eec86511ad6b35b459adee9f8c4b4e769f8a45f91.png.jpg?w=640&amp;h=auto" alt="Peaky Blinders Boxing Club Hoodie" class="mehsul-sekli" />
+          <p class="mehsul-adi">Peaky Blinders Boxing Club Hoodie</p>
+        </a>
+      </div>
+
+      <div class="mehsul-karti">
+        <a href="ekran.htm?id=peaky-blinders-under-new-management-t-shirt">
+          <img src="https://images.podos.io/4a8d4a9f6263978e0fc7a41cbced3901cd46ee0232c448a3.png.jpg?w=640&amp;h=auto" alt="Under New Management T-Shirt" class="mehsul-sekli" />
+          <p class="mehsul-adi">Under New Management T-Shirt</p>
+        </a>
+      </div>
+
+      <div class="mehsul-karti">
+        <a href="ekran.htm?id=under-new-management-peaky-blinders-jumper">
+          <img src="https://images.podos.io/55f8c1989ebc364a3a46be2837a0ea4bff6cff54de8f2653.png.jpg?w=640&amp;h=auto" alt="Under New Management Sweatshirt" class="mehsul-sekli" />
+          <p class="mehsul-adi">Under New Management Sweatshirt</p>
+        </a>
+      </div>
+
+      <div class="mehsul-karti">
+        <a href="ekran.htm?id=peaky-blinders-shelby-gin-jumper">
+          <img src="https://images.podos.io/434cf37e3aae4031e23f39c2a47fbdb5b40b0675a1a4961d.png.jpg?w=640&amp;h=auto" alt="Shelby Dry Gin Sweater" class="mehsul-sekli" />
+          <p class="mehsul-adi">Shelby Dry Gin Sweater</p>
+        </a>
+      </div>
+    </div>
+    <div class="mehsul-sirasi">
+      <div class="mehsul-karti">
+        <a href="ekran.htm?id=peaky-blinders-shelby-gin-hoodie">
+          <img src="https://images.podos.io/6b328b58fe737af739fe279e01514f10d6ddbcae2815a467.png.jpg?w=640&amp;h=auto" alt="Shelby Dry Gin Hoodie" class="mehsul-sekli" />
+          <p class="mehsul-adi">Shelby Dry Gin Hoodie</p>
+        </a>
+      </div>
+
+      <div class="mehsul-karti">
+        <a href="ekran.htm?id=peaky-blinders-bandana-t-shirt">
+          <img src="https://images.podos.io/a9271f0fc038612d30e2a2968b19aedea5773b9bdc8b2b5e.png.jpg?w=640&amp;h=auto" alt="Peaky Blinders Paisley T-Shirt" class="mehsul-sekli" />
+          <p class="mehsul-adi">Peaky Blinders Paisley T-Shirt</p>
+        </a>
+      </div>
+
+      <div class="mehsul-karti">
+        <a href="ekran.htm?id=peaky-blinders-bakerboy-jumper">
+          <img src="https://images.podos.io/8f71e515c0e7bad9cd3121ac03cad91615eaf05d8d542bf1.png.jpg?w=640&amp;h=auto" alt="Peaky Blinders Bakerboy Sweater" class="mehsul-sekli" />
+          <p class="mehsul-adi">Peaky Blinders Bakerboy Sweater</p>
+        </a>
+      </div>
+
+      <div class="mehsul-karti">
+        <a href="ekran.htm?id=polly-gray-t-shirt">
+          <img src="https://images.podos.io/37d13fe1ed4995de4d2ea912597eef28ddab413d3beb0dc1.png.jpg?w=640&amp;h=auto" alt="Polly Gray T-Shirt" class="mehsul-sekli" />
+          <p class="mehsul-adi">Polly Gray T-Shirt</p>
+        </a>
+      </div>
+    </div>
+    <div class="mehsul-sirasi">
+      <div class="mehsul-karti">
+        <a href="ekran.htm?id=peaky-blinders-grace-womens-t-shirt">
+          <img src="https://images.podos.io/209acb3194c5e3696db7dc693850c46c9febfe62469df2c7.png.jpg?w=640&amp;h=auto" alt="Peaky Blinders Grace T-Shirt" class="mehsul-sekli" />
+          <p class="mehsul-adi">Peaky Blinders Grace T-Shirt</p>
+        </a>
+      </div>
+
+      <div class="mehsul-karti">
+        <a href="ekran.htm?id=peaky-blinders-grace-jumper">
+          <img src="https://images.podos.io/a10e249261154d25b1d029fde21c3161182ddf8a2979d6f3.png.jpg?w=640&amp;h=auto" alt="Peaky Blinders Grace Sweatshirt" class="mehsul-sekli" />
+          <p class="mehsul-adi">Peaky Blinders Grace Sweatshirt</p>
+        </a>
+      </div>
+
+      <div class="mehsul-karti">
+        <a href="ekran.htm?id=shelby-dry-gin-enamel-mug">
+          <img src="https://images.podos.io/plgdtjvnnrrxvpegmaetdsyuynjnun9fxp5ar0mscx4t0t4i.jpeg.jpg?w=640&amp;h=auto" alt="Shelby Dry Gin Enamel Mug" class="mehsul-sekli" />
+          <p class="mehsul-adi">Shelby Dry Gin Enamel Mug</p>
+        </a>
+      </div>
+
+      <div class="mehsul-karti">
+        <a href="ekran.htm?id=by-order-of-the-peaky-blinders-mug">
+          <img src="https://images.podos.io/cqw0ghmhgxcamitl2lbewzlxciigbmi0ch24my9ipmjib0se.jpeg.jpg?w=640&amp;h=auto" alt="By Order of the Peaky Blinders Enamel Mug" class="mehsul-sekli" />
+          <p class="mehsul-adi">By Order of the Peaky Blinders Enamel Mug</p>
+        </a>
+      </div>
+    </div>
+    <div class="mehsul-sirasi">
+      <div class="mehsul-karti">
+        <a href="ekran.htm?id=peaky-blinders-garrison-mug">
+          <img src="https://images.podos.io/ckawjrq8zzqorasykkct5l6q81z4ck4sta0ypjnltt1harcl.jpeg.jpg?w=640&amp;h=auto" alt="The Garrison Enamel Mug" class="mehsul-sekli" />
+          <p class="mehsul-adi">The Garrison Enamel Mug</p>
+        </a>
+      </div>
+
+      <div class="mehsul-karti">
+        <a href="ekran.htm?id=peaky-blinders-jumper">
+          <img src="https://images.podos.io/f2c0fcf6953e1b0bdd6b536445b5387d4e1ed4b6eca8354d.png.jpg?w=640&amp;h=auto" alt="Shelby Co Ltd Sweatshirt" class="mehsul-sekli" />
+          <p class="mehsul-adi">Shelby Co Ltd Sweatshirt</p>
+        </a>
+      </div>
+
+      <div class="mehsul-karti">
+        <a href="ekran.htm?id=peaky-blinders-hoodie">
+          <img src="https://images.podos.io/115505e8a470f27d8413d49d154c394d726a1a06e2f0ff42.png.jpg?w=640&amp;h=auto" alt="Shelby Co Ltd Hoodie" class="mehsul-sekli" />
+          <p class="mehsul-adi">Shelby Co Ltd Hoodie</p>
+        </a>
+      </div>
+
+      <div class="mehsul-karti">
+        <a href="ekran.htm?id=personalised-peaky-blinders-gift-bag">
+          <img src="https://images.podos.io/9a39ef8ad2beabbc64d9ad1ff5e8feab346ada1b047ac27e.png.jpg?w=640&amp;h=auto" alt="Personalised Peaky Blinders Gift Bag" class="mehsul-sekli" />
+          <p class="mehsul-adi">Personalised Peaky Blinders Gift Bag</p>
+        </a>
+      </div>
+    </div>
+    <div class="mehsul-sirasi">
+      <div class="mehsul-karti">
+        <a href="ekran.htm?id=peaky-blinders-boxing-vest">
+          <img src="https://images.podos.io/8e1699aa0aed8cdf8516d76569cda016e7033876dd51eb13.png.jpg?w=640&amp;h=auto" alt="Peaky Blinders Boxing Vest" class="mehsul-sekli" />
+          <p class="mehsul-adi">Peaky Blinders Boxing Vest</p>
+        </a>
+      </div>
+
+      <div class="mehsul-karti">
+        <a href="ekran.htm?id=peaky-blinders-bakerboy-oversize-t-shirt">
+          <img src="https://images.podos.io/707caf08250b3056f8561bd0895e1b0a3348076812863ed6.png.jpg?w=640&amp;h=auto" alt="Peaky Blinders Bakerboy Oversized T-Shirt" class="mehsul-sekli" />
+          <p class="mehsul-adi">Peaky Blinders Bakerboy Oversized T-Shirt</p>
+        </a>
+      </div>
+
+      <div class="mehsul-karti">
+        <a href="ekran.htm?id=the-shelby-company-oversize-t-shirt">
+          <img src="https://images.podos.io/3146bbeb9304fd15eba4c242a9481a3c112e155b244fd9d5.png.jpg?w=640&amp;h=auto" alt="The Shelby Company Oversized T-Shirt" class="mehsul-sekli" />
+          <p class="mehsul-adi">The Shelby Company Oversized T-Shirt</p>
+        </a>
+      </div>
+
+      <div class="mehsul-karti">
+        <a href="ekran.htm?id=the-garrison-oversize-t-shirt">
+          <img src="https://images.podos.io/5d3d7797aa0f6eac431c8f2cc49279dbc3cebab92f7f90c0.png.jpg?w=640&amp;h=auto" alt="The Garrison Oversized T-Shirt" class="mehsul-sekli" />
+          <p class="mehsul-adi">The Garrison Oversized T-Shirt</p>
+        </a>
+      </div>
+    </div>
+    <div class="mehsul-sirasi">
+      <div class="mehsul-karti">
+        <a href="ekran.htm?id=shelby-co-ltd-t-oversize-shirt">
+          <img src="https://images.podos.io/f04d2531cd7ebd7125023cb9b5bde50a8f1ffa04fb2e7f17.png.jpg?w=640&amp;h=auto" alt="Shelby Co Ltd Oversized T-Shirt" class="mehsul-sekli" />
+          <p class="mehsul-adi">Shelby Co Ltd Oversized T-Shirt</p>
+        </a>
+      </div>
+
+      <div class="mehsul-karti">
+        <a href="ekran.htm?id=peaky-blinders-small-heath-oversize-t-shirt">
+          <img src="https://images.podos.io/28dfbbaa1fbc144471f9394a571621ffcafcc918ee121651.png.jpg?w=640&amp;h=auto" alt="Peaky Blinders Small Heath Oversized T-Shirt" class="mehsul-sekli" />
+          <p class="mehsul-adi">Peaky Blinders Small Heath Oversized T-Shirt</p>
+        </a>
+      </div>
+
+      <div class="mehsul-karti">
+        <a href="ekran.htm?id=peaky-blinders-razor-t-shirt">
+          <img src="https://images.podos.io/6801afebcd3005f49df29a54d9ea8a2aea3bce9582619ee3.png.jpg?w=640&amp;h=auto" alt="Tommy Shelby T-Shirt" class="mehsul-sekli" />
+          <p class="mehsul-adi">Tommy Shelby T-Shirt</p>
+        </a>
+      </div>
+
+      <div class="mehsul-karti">
+        <a href="ekran.htm?id=tommy-shelby-heavyweight-oversized-t-shirt">
+          <img src="https://images.podos.io/206f0ecc4cdd55d0216251acd3846a56d1c88fb67f064a1c.png.jpg?w=640&amp;h=auto" alt="Tommy Shelby Oversized T-Shirt" class="mehsul-sekli" />
+          <p class="mehsul-adi">Tommy Shelby Oversized T-Shirt</p>
+        </a>
+      </div>
+    </div>
+    <div class="mehsul-sirasi">
+      <div class="mehsul-karti">
+        <a href="ekran.htm?id=peaky-blinders-razor-blade-hoodie">
+          <img src="https://images.podos.io/15f0008d5d6554257964ad79b1cd702e698156aa2805680a.png.jpg?w=640&amp;h=auto" alt="Tommy Shelby Hoodie" class="mehsul-sekli" />
+          <p class="mehsul-adi">Tommy Shelby Hoodie</p>
+        </a>
+      </div>
+
+      <div class="mehsul-karti">
+        <a href="ekran.htm?id=tommy-shelby-jumper">
+          <img src="https://images.podos.io/234ffe879fa5f28292ede9cd27721b35c5c5a5225d19fc09.png.jpg?w=640&amp;h=auto" alt="Tommy Shelby Jumper" class="mehsul-sekli" />
+          <p class="mehsul-adi">Tommy Shelby Jumper</p>
+        </a>
+      </div>
+
+      <div class="mehsul-karti">
+        <a href="ekran.htm?id=shelby-co-ltd-peaky-blinders-t-shirt">
+          <img src="https://images.podos.io/fafe77f0840ca81ade3a4b25d96a506e2dbefbe1b565922c.png.jpg?w=640&amp;h=auto" alt="Shelby Co Ltd T-Shirt" class="mehsul-sekli" />
+          <p class="mehsul-adi">Shelby Co Ltd T-Shirt</p>
+        </a>
+      </div>
+
+      <div class="mehsul-karti">
+        <a href="ekran.htm?id=peaky-blinders-silhouette-t-shirt">
+          <img src="https://images.podos.io/a0cc6e0555fbb0ea6848c67199e5540cb60efb77ceadedf3.png.jpg?w=640&amp;h=auto" alt="Peaky Blinders Small Heath T-Shirt" class="mehsul-sekli" />
+          <p class="mehsul-adi">Peaky Blinders Small Heath T-Shirt</p>
+        </a>
+      </div>
+    </div>
+    <div class="mehsul-sirasi">
+      <div class="mehsul-karti">
+        <a href="ekran.htm?id=peaky-blinders-small-heath-hoodie">
+          <img src="https://images.podos.io/47309f66705c8961bbdb8c351eae23845260a3c9c818ab5e.png.jpg?w=640&amp;h=auto" alt="Peaky Blinders Hoodie" class="mehsul-sekli" />
+          <p class="mehsul-adi">Peaky Blinders Hoodie</p>
+        </a>
+      </div>
+
+      <div class="mehsul-karti">
+        <a href="ekran.htm?id=tommy-shelby-sweatshirt">
+          <img src="https://images.podos.io/e93814e15c549ee4f6599232b572991337e29b597dd01c8a.png.jpg?w=640&amp;h=auto" alt="Peaky Blinders Small Heath Sweatshirt" class="mehsul-sekli" />
+          <p class="mehsul-adi">Peaky Blinders Small Heath Sweatshirt</p>
+        </a>
+      </div>
+
+      <div class="mehsul-karti">
+        <a href="ekran.htm?id=peaky-blinders-by-order-hoodie">
+          <img src="https://images.podos.io/38d79977057e6d66425579bbea0d218f1b7809949517d214.png.jpg?w=640&amp;h=auto" alt="Peaky Blinders Bakerboy Hoodie" class="mehsul-sekli" />
+          <p class="mehsul-adi">Peaky Blinders Bakerboy Hoodie</p>
+        </a>
+      </div>
+
+      <div class="mehsul-karti">
+        <a href="ekran.htm?id=peaky-blinders-garrison-t-shirt">
+          <img src="https://images.podos.io/0cddcf3f177cfa54f63f2f4e11697e3c0ef20160ff0c0904.png.jpg?w=640&amp;h=auto" alt="The Garrison (Light) T-Shirt" class="mehsul-sekli" />
+          <p class="mehsul-adi">The Garrison (Light) T-Shirt</p>
+        </a>
+      </div>
+    </div>
+</section>
+
+</main>
+<footer class="footer">
+    <div class="footer-container">
+        <div class="footer-column">
+            <h3>Menu</h3>
+            <ul>
+                <li><a href="#">Men</a></li>
+                <li><a href="#">Women</a></li>
+                <li><a href="#">T-Shirts</a></li>
+                <li><a href="#">Sweatshirts &<br> Hoodies</a></li>
+                <li><a href="#">Oversized</a></li>
+                <li><a href="#">Accessories</a></li>
+                <li><a href="#">Gift Guide</a></li>
+            </ul>
+        </div>
+        <div class="footer-column">
+            <h3>Help</h3>
+            <ul>
+                <li><a href="#">Help Centre</a></li>
+                <li><a href="#">My Order</a></li>
+                <li><a href="#">Delivery</a></li>
+                <li><a href="#">Returns &<br> Exchanges</a></li>
+                <li><a href="#">Sizing</a></li>
+                <li><a href="#">Report Trademark<br> Infringement</a></li>
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="#">Terms of Sale</a></li>
+            </ul>
+        </div>
+        <div class="footer-column confidence">
+            <h3>Pay With Confidence</h3>
+            <p class="main-text">
+                Our products are made from<br>
+                sustainable materials and printed in<br>
+                a renewable energy powered factory.
+            </p>
+            <p class="captcha-text">
+                Our cart is protected by reCAPTCHA and the<br>
+                Google Privacy Policy and Terms of Service<br>
+                apply.
+            </p>
+            <div class="payment-methods">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRekAEjwhYAdFQ2O1G1ZXgF2BbqRqoe2KH_OLjK0zcxBBHGZpdVoJDkGzo7&s=10" alt="Visa">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/a/a4/Mastercard_2019_logo.svg?utm_source=ru.wikipedia.org&utm_campaign=index&utm_content=original" alt="Mastercard">
+                <img src="https://icm.aexp-static.com/Internet/Acquisition/US_en/AppContent/OneSite/category/cardarts/platinum-card.png" alt="American Express">
+                <img src="https://qebulol.az/wp-content/uploads/2025/06/Paypal_2014_logo.png" alt="PayPal">
+            </div>
+        </div>
+        <div class="footer-column currency">
+            <h3>Currency</h3>
+            <div class="currency-list">
+                <span class="active">£</span>
+                <span>$</span>
+                <span>€</span>
+                <span>＄</span>
+                <span>₺</span>
+                <span>¥</span>
+            </div>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <a href="#">Contact</a>
+        <a href="#">Terms</a>
+        <a href="#">Remill</a>
+        <a href="#">Shipping</a>
+    </div>
+</footer>
+<script src="header-count.js"></script>
+<script src="products.js"></script>
+<script src="section.js"></script>
+</body>
+</html>
